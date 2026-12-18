@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/digvijay165/the-cpp-series/actions/workflows/build.yml"><img src="https://github.com/digvijay165/the-cpp-series/actions/workflows/build.yml/badge.svg" alt="Build"></a>
+  <a href="https://github.com/digvijay165/The-CPP-Series/actions/workflows/build.yml"><img src="https://github.com/digvijay165/The-CPP-Series/actions/workflows/build.yml/badge.svg" alt="Build"></a>
   <img src="https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white" alt="C++17">
   <img src="https://img.shields.io/badge/programs-24-7FB3E6" alt="24 programs">
   <img src="https://img.shields.io/badge/warnings-0-brightgreen" alt="0 warnings">
@@ -49,8 +49,8 @@ Each folder holds the `.cpp` files, a screenshot of every program running, and a
 You need a C++17 compiler such as g++ (on Windows, MinGW or MSYS2).
 
 ```bash
-git clone https://github.com/digvijay165/the-cpp-series.git
-cd the-cpp-series/assignment-06
+git clone https://github.com/digvijay165/The-CPP-Series.git
+cd The-CPP-Series/assignment-06
 g++ -std=c++17 Question2.cpp -o Question2
 ./Question2
 ```
@@ -118,7 +118,7 @@ Destructor called: object 'obj1' destroyed
 |---|---|---|
 | 🐍 | [The Python Series](https://github.com/digvijay165/The-Python-Series) | Nine projects: basics, Tkinter, PostgreSQL, Flask, Django REST, scraping, OpenCV, Selenium, sockets |
 | ⚙️ | **The C++ Series** | You are here |
-| ☕ | [The Java Series](https://github.com/digvijay165/the-java-series) | Systems built from scratch in plain Java, starting with a Redis-compatible server |
+| ☕ | [The Java Series](https://github.com/digvijay165/The-Java-Series) | Systems built from scratch in plain Java, starting with a Redis-compatible server |
 
 ---
 
