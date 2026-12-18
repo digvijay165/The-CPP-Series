@@ -1,43 +1,63 @@
-# The C++ Series
+<p align="center">
+  <img src="assets/banner.svg" alt="The C++ Series" width="100%">
+</p>
 
-[![Build](https://github.com/digvijay165/the-cpp-series/actions/workflows/build.yml/badge.svg)](https://github.com/digvijay165/the-cpp-series/actions/workflows/build.yml)
-![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white)
-![Programs](https://img.shields.io/badge/programs-24-informational)
+<p align="center">
+  <a href="https://github.com/digvijay165/the-cpp-series/actions/workflows/build.yml"><img src="https://github.com/digvijay165/the-cpp-series/actions/workflows/build.yml/badge.svg" alt="Build"></a>
+  <img src="https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white" alt="C++17">
+  <img src="https://img.shields.io/badge/programs-24-7FB3E6" alt="24 programs">
+  <img src="https://img.shields.io/badge/warnings-0-brightgreen" alt="0 warnings">
+</p>
 
-24 C++ programs from ten assignments: loops, strings, functions, classes, overloading, inheritance, destructors, exceptions, file handling, pointers and the STL.
+<p align="center">
+  <b>24 C++ programs from ten assignments</b>: loops, strings, functions, classes, overloading, inheritance,<br>
+  destructors, exceptions, file handling, pointers and the STL. Each one comes with a screenshot of it running.
+</p>
 
-Every program has a screenshot of it running. Each push compiles all of them with `-Wall -Wextra -pedantic -Werror`, so the code stays warning-free.
+<p align="center">
+  <a href="#-assignments">Assignments</a> ·
+  <a href="#-quick-start">Quick start</a> ·
+  <a href="#-a-quick-look">A quick look</a> ·
+  <a href="#-what-i-learned">What I learned</a> ·
+  <a href="#-more-series">More series</a>
+</p>
 
-## What's inside
+> [!NOTE]
+> Every push compiles all 24 programs with `-Wall -Wextra -pedantic -Werror`, so the code stays warning-free.
 
-| Folder | Topic | Programs |
-|---|---|---|
-| [`assignment-02`](assignment-02) | Loops | Natural numbers 1 to 10, perfect numbers up to 500, GCD with the Euclidean algorithm |
-| [`assignment-03`](assignment-03) | Strings | Duplicate characters, find a character's position, count vowels and consonants |
-| [`assignment-04`](assignment-04) | Functions | Voting eligibility, calculator with + − × ÷ and ^, `max_two` |
-| [`assignment-05`](assignment-05) | Structs and classes | `Student` struct, reverse a number, factorial with a class |
-| [`assignment-06`](assignment-06) | Overloading | Function overloading with `sum()`, operator overloading on a `Complex` class |
-| [`assignment-07`](assignment-07) | Inheritance | Fix a derived pointer aimed at a base object, fix `private` members a derived class can't reach |
-| [`assignment-08`](assignment-08) | Destructors and abstract classes | Destructor called on scope exit, `Shape` area for a rectangle and a triangle |
-| [`assignment-09`](assignment-09) | Exception handling | Division by zero, `int` and `char` exceptions |
-| [`assignment-10`](assignment-10) | File handling | Write a student's details to a text file, read them back |
-| [`assignment-11`](assignment-11) | Pointers and the STL | Every position of a substring using pointers, a linked list with `std::list` |
+---
+
+## 📂 Assignments
+
+| # | Topic | Programs |
+|:-:|---|---|
+| [02](assignment-02) | 🔁 **Loops** | Natural numbers 1 to 10 · perfect numbers up to 500 · GCD with the Euclidean algorithm |
+| [03](assignment-03) | 🔤 **Strings** | Duplicate characters · a character's position · vowels and consonants |
+| [04](assignment-04) | 🧩 **Functions** | Voting eligibility · calculator with + − × ÷ and ^ · `max_two` |
+| [05](assignment-05) | 🏗️ **Structs and classes** | `Student` struct · reverse a number · factorial with a class |
+| [06](assignment-06) | ➕ **Overloading** | `sum()` function overloading · operators on a `Complex` class |
+| [07](assignment-07) | 🧬 **Inheritance** | A derived pointer aimed at a base object · `private` members a derived class can't reach |
+| [08](assignment-08) | 🧹 **Destructors and abstract classes** | Destructor on scope exit · `Shape` area for a rectangle and a triangle |
+| [09](assignment-09) | 🚨 **Exception handling** | Division by zero · `int` and `char` exceptions |
+| [10](assignment-10) | 📄 **File handling** | Write a student's details to a file and read them back |
+| [11](assignment-11) | 📍 **Pointers and the STL** | Every position of a substring with pointers · a linked list with `std::list` |
 
 Each folder holds the `.cpp` files, a screenshot of every program running, and a short README with the questions.
 
-## How to run
+## 🚀 Quick start
 
 You need a C++17 compiler such as g++ (on Windows, MinGW or MSYS2).
 
 ```bash
-cd assignment-06
+git clone https://github.com/digvijay165/the-cpp-series.git
+cd the-cpp-series/assignment-06
 g++ -std=c++17 Question2.cpp -o Question2
 ./Question2
 ```
 
 In Windows PowerShell, run `.\Question2.exe` instead of `./Question2`.
 
-## A quick look
+## 👀 A quick look
 
 Operator overloading on a `Complex` class ([assignment 6](assignment-06)):
 
@@ -67,15 +87,42 @@ Back in main(), about to end the program
 Destructor called: object 'obj1' destroyed
 ```
 
-## What I learned
+## 🎓 What I learned
 
-- `for` and `while` loops, and the Euclidean algorithm for GCD
-- Treating a string as an array: frequency tables and character search
-- Splitting a program into small functions with clear return values
+<table>
+<tr>
+<td valign="top" width="50%">
+
+- `for` and `while` loops, and the Euclidean algorithm
+- Treating a string as an array: frequency tables and search
+- Splitting a program into small functions with clear returns
 - `struct` vs `class`, and keeping data `private`
-- Overloading functions by parameter list, and operators like `+`, `-` and `==`
-- Why a `Derived*` can't point at a `Base` object, and when to use `protected`
-- Destructors, `virtual` functions, and abstract classes with pure virtual methods
-- `throw`, `try` and `catch` with standard and built-in exception types
-- Writing and reading text files with `ofstream` and `ifstream`
-- Walking a string with pointers, and using `std::list` and `std::vector`
+- Overloading functions, and operators like `+`, `-` and `==`
+
+</td>
+<td valign="top" width="50%">
+
+- Why a `Derived*` can't point at a `Base`, and when to use `protected`
+- Destructors, `virtual` functions and abstract classes
+- `throw`, `try` and `catch` with standard and built-in types
+- Writing and reading files with `ofstream` and `ifstream`
+- Walking a string with pointers, `std::list` and `std::vector`
+
+</td>
+</tr>
+</table>
+
+## 📚 More series
+
+| | Series | What's inside |
+|---|---|---|
+| 🐍 | [The Python Series](https://github.com/digvijay165/The-Python-Series) | Nine projects: basics, Tkinter, PostgreSQL, Flask, Django REST, scraping, OpenCV, Selenium, sockets |
+| ⚙️ | **The C++ Series** | You are here |
+| ☕ | [The Java Series](https://github.com/digvijay165/the-java-series) | Systems built from scratch in plain Java, starting with a Redis-compatible server |
+
+---
+
+<p align="center">
+  Made by <a href="https://github.com/digvijay165"><b>Digvijay Singh</b></a> · B.Tech AI &amp; Data Science<br>
+  <sub>If this helped you, a ⭐ is always appreciated.</sub>
+</p>
